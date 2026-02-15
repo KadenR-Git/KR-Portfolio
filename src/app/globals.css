@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warmer, more organic palette */
+  --color-lab-black: #0b0a09;
+  --color-lab-amber: #3a78e3; /* Warmer, less "neon" */
+  --color-lab-stone: #1c1917; /* For cards/sections */
+  --color-lab-paper: #f5f5f4; /* For main text */
+}
+
+body {
+  background-color: #050505;
+  color: #e7e5e4;
+  /* Reduced opacity of the noise and increased the scale to make it "distant" */
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.03) 2px, transparent 1px),
+    linear-gradient(to bottom, #0a0a0a, #050505);
+  background-size: 80px 80px, 100% 100%; 
+  background-attachment: fixed;
+}
+
+/* Softer accents */
+.amber-glow {
+  text-shadow: 0 0 15px rgb(231, 69, 201);
+}
