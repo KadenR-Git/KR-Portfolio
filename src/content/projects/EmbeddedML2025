@@ -1,0 +1,31 @@
+---
+title: "Embedded ML 2025"
+date: "2025"
+type: "project"
+tags: ["AI", "Neural Network", "Embedded"]
+summary: "A tiny CNN, trained from scratch and deployed on local embedded hardware."
+isLongForm: false
+---
+
+Overview
+------------------
+This project concerned training and deploying a small CNN to fit on a mere 256kb memory buffer. The model was then deployed on a real edge-hardware device, where it was used for wakeword detection for a seperate school project. 
+
+Technical Summary
+------------------
+-The neural network was trained entirely in Google Collab, primarily using Tensorflow(specifically TFLite Micro). 
+
+-It was designed to fit on a RAM buffer of only 256kb in order to accomodate the Arduino Nano 33 BLE Sense microcontroller.
+
+-The model was trained from scratch on a wakeword dataset, enabling it to detect "open" and "close" as wakewords.
+
+-The final model fit into 200-256kb of RAM, and had roughly that many parameters due to it's native FP8 quantization level.
+
+Takeaways
+------------------
+-Through this experience, I gained experience with a variety of AI/ML tools, including:
+    -Google Collab with Python
+    -Tensorflow/TFLite/TFLite Micro
+    -Arduino IDE
+
+I also gained crucial foundational experience with Neural Networks, experimenting with such concepts as optimization, loss, gradient descent, layering, and activation functions.
